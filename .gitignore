@@ -1,0 +1,13 @@
+# 依赖
+node_modules/
+
+# 开发产物（探针截图、临时日志）
+_probe/out/
+_probe/shot-*.png
+*.log
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
